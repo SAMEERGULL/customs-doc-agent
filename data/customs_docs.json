@@ -1,0 +1,52 @@
+[
+  {
+    "id": "doc_001",
+    "title": "What is an HS code?",
+    "text": "A Harmonized System (HS) code is an internationally standardized numerical code used to classify traded products. It typically consists of six digits agreed globally, with countries often adding extra digits for more specific national classification. Customs authorities use the HS code to determine which duty rate, restrictions, or licensing requirements apply to a shipment."
+  },
+  {
+    "id": "doc_002",
+    "title": "How import duty is generally calculated",
+    "text": "Import duty is commonly calculated as a percentage of the customs value of the goods, which usually includes the cost of the goods, insurance, and freight (CIF value). The applicable percentage depends on the HS code classification and the country of origin, since trade agreements can reduce or eliminate duty for qualifying goods."
+  },
+  {
+    "id": "doc_003",
+    "title": "De minimis thresholds",
+    "text": "Many countries set a de minimis value threshold below which imported goods are exempt from duty, tax, or formal customs declarations entirely. This threshold varies significantly by country and is intended to reduce administrative burden for low-value shipments such as small e-commerce parcels."
+  },
+  {
+    "id": "doc_004",
+    "title": "Required documentation for a standard import declaration",
+    "text": "A standard import declaration generally requires a commercial invoice, a packing list, a bill of lading or airway bill, and a certificate of origin if claiming preferential duty treatment. Additional permits or certificates may be required for restricted categories such as food, chemicals, or controlled items."
+  },
+  {
+    "id": "doc_005",
+    "title": "Restricted and controlled goods",
+    "text": "Certain categories of goods, such as firearms, ammunition, hazardous chemicals, and some agricultural products, require special permits or licenses before a customs authority will accept a declaration. These goods are often flagged for manual review even when all paperwork is otherwise complete."
+  },
+  {
+    "id": "doc_006",
+    "title": "Country of origin and preferential trade agreements",
+    "text": "The declared country of origin determines whether a shipment qualifies for reduced or zero duty rates under a free trade agreement. Origin is typically established through a certificate of origin or a supplier's declaration, and customs authorities may request supporting evidence if origin is disputed."
+  },
+  {
+    "id": "doc_007",
+    "title": "Customs value vs. invoice value",
+    "text": "Customs value is not always identical to the invoice value. It is usually built from the transaction value of the goods, adjusted to include costs like international freight and insurance up to the port of entry, while excluding costs incurred after import such as domestic delivery."
+  },
+  {
+    "id": "doc_008",
+    "title": "Post-clearance audits",
+    "text": "Customs authorities may select declarations for a post-clearance audit after goods have already been released, reviewing supporting documents, valuation, and classification to confirm the duty paid was correct. Discrepancies found during an audit can result in additional duty owed, penalties, or further compliance scrutiny."
+  },
+  {
+    "id": "doc_009",
+    "title": "Bulk vs. individual declarations",
+    "text": "Some customs systems allow a single bulk declaration covering multiple line items or shipments from the same importer in a given period, rather than filing a separate declaration for each consignment, which can reduce administrative overhead for high-volume traders."
+  },
+  {
+    "id": "doc_010",
+    "title": "Common reasons a declaration is rejected",
+    "text": "Declarations are commonly rejected for mismatched values between the invoice and the declared customs value, missing or invalid certificates of origin, an HS code that doesn't match the product description, or missing mandatory supporting documents for restricted goods categories."
+  }
+]

@@ -1,0 +1,8 @@
+# Optional: real sentence-embedding search instead of the TF-IDF fallback.
+# Only install this AFTER the core requirements.txt works for you, and only if you
+# want slightly better retrieval quality -- the agent runs correctly without it.
+# Pulls in torch, which does not always have a matching wheel for every Python
+# version/platform; if `pip install -r requirements-optional.txt` fails to resolve,
+# just skip it and keep using the TF-IDF fallback.
+sentence-transformers>=3.0
+faiss-cpu>=1.8

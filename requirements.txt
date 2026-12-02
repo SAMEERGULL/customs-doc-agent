@@ -1,0 +1,10 @@
+# Core deps -- this is all you need. retrieval.py's TF-IDF fallback (scikit-learn)
+# is what the agent actually uses; see requirements-optional.txt for the real
+# embedding-model path, which pulls in torch and can fail to resolve depending on
+# your Python version/platform.
+langgraph>=1.2
+langchain-core>=1.8
+langchain-groq>=1.2
+scikit-learn>=1.5
+numpy>=1.26
+python-dotenv>=1.0
